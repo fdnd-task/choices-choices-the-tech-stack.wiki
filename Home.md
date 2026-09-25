@@ -17,14 +17,14 @@ In deze sprint experimenteer je met andere frameworks en tools; je ontwerpt en b
 
 Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende opdrachten in aan bod komen:
 
-- [Sprint Planning](sprint-planning.md)
-- [Justify Your Techstack](justify-your-techstack.md)
-- [Projectinrichting](projectinrichting.md)
-- [Code/Design-review](code-design-review-week-1.md)
-- [Mentor](mentor.md)
-- [Workshop React/Next.js](react-next.md)
-- [Wrap-up](wrap-up.md)
-- [Presentaties Justify Your Techstack](presentaties-techstack.md)
+- [Sprint Planning](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Sprintplanning)
+- [Justify Your Techstack](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Justify-your-techstack)
+- [Projectinrichting](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Projectinrichting)
+- [Code/Design-review](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Code-Design-review-week-1)
+- [Mentor](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Mentor)
+- [Workshop React/Next.js](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/React---next)
+- [Wrap-up](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Wrap%E2%80%90up)
+- [Presentaties Justify Your Techstack + retrospect](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Retrospect)
 
 ## Definition of done
 
