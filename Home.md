@@ -13,7 +13,7 @@ Bij FDND vinden we het belangrijk dat studenten [framework agnostisch](https://d
 
 ## Werkwijze
 
-In deze sprint experimenteer je met andere frameworks en tools; je ontwerpt en bouwt precies dezelfde website met een andere tech-stack.
+In deze sprint experimenteer je met andere frameworks en tools; je ontwerpt en bouwt precies dezelfde website met een andere tech-stack. Er staat ook een [Stagemarkt](stagemarkt.md) op het programma waar bedrijven en studenten kunnen kennismaken. In de studio kunnen de bedrijven en studenten vooruitkijken op een mogelijke afstudeerstage. 
 
 Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende opdrachten in aan bod komen:
 
