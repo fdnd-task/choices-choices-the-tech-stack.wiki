@@ -36,6 +36,7 @@ Deze opdrachten zijn done als:
 - [ ] Jullie ontwerp is geïmplementeerd in Sveltekit met HTML en CSS
 - [ ] De website is mobile-first, responsive en accessible
 - [ ] De website is uitvoerig getest, testresultaten zijn navolgbaar en verwerkt
+- [ ] Jullie hebben de standaard meetings van SCRUM uitgevoerd
 
 ### Individueel
 - [ ] Je hebt ten minste drie nieuwe frameworks en tools onderzocht en uitgeprobeerd
