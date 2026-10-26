@@ -23,7 +23,9 @@ Jouw keuze voor een tech-stack heeft enorme impact op alledrie deze partijen en 
 In jouw onderzoek ga je van de drie eerdergenoemde invalshoeken uit bij het onderzoeken van de gebruikservaring:
 - [User eXperience (UX)](#1-user-experience)
 - [Developer eXperience (DX)](#2-developer-experience)
+<!--
 - [Content management eXperience (CX)](#3-content-management-experience)
+-->
 
 Begin met het op een rij zetten van drie verschillende tech-stacks:
 1. 11ty
@@ -62,6 +64,7 @@ Tenslotte is een **heldere interface** (bijv. API) waar je tegen aan programmeer
 1. Onderzoek de tech-stack op developer experience. Het beste is een klein project met de tech-stack proberen te realiseren, bijvoorbeeld een oude leertaak.
 2. Documenteer je bevindingen in een Gist! Bijvoorbeeld door genoemde punten te beschrijven: functies, betrouwbaarheid, gemak en helderheid.
 
+<!--
 #### 3. Content Management eXperience
 
 Het CMS gaat gebruikt worden door de opdrachtgevers of andere content beheerders. Of de beheerders jouw CMS kunnen gebruiken hangt af van het gebruiksgemak en de benodigde technische capaciteit. Als je een ingewikkeld GraphQL systeem gebruikt met onderlinge afhankelijkheden moet een CM-team best tech-savvy zijn, bij een tool als Prismic valt dat heel erg mee (zeker als je user-levels gebruikt!).
@@ -72,8 +75,8 @@ Wat voor eisen stelt jouw tech-stack aan de beheerder van het systeem? Hebben ze
 
 1. Onderzoek de tech-stack op content management experience. Een andere opleiding bij de Faculteit, Smart Media Production, gaat over content-beheer. Misschien kan je een van hun studenten interviewen over wat ze prettig vinden. Je kunt zelfs vragen of ze in een door jouw opgezet systeem content toe te voegen en of ze dat prettig vinden..
 2. Documenteer je bevindingen in een Gist! 
-
-#### 4. Presentatie (tijdens de retrospect)
+-->
+#### 3. Presentatie (tijdens de retrospect)
 
 Het hele onderzoek is te substantieel om te presenteren. Voeg daarom de conclusie en een paar *key-insights* uit elk van bovenstaande stappen samen een presentatie. Maak een korte presentatie in bijvoorbeeld powerpoint, waarin je in maximaal 5 slides (zonder introsheet en agenda) jouw bevindingen presenteert. Zorg er voor dat jouw presentatie te begrijpen is voor iemand die weet wat het frontend vakgebied inhoudt. Je presenteert dus niet aan leken.
 
