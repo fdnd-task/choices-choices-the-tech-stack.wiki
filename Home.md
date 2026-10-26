@@ -5,7 +5,7 @@ Onderzoek een andere tech-stack voor het ontwerpen en bouwen van een website voo
 
 ## Context
 
-Deze leertaak hoort bij sprint 15: Choices, choices ... Dit is een opdracht die je individueel in je team uitvoert voor jouw opdrachtgever.
+Deze leertaak hoort bij sprint 16: Choices, choices ... Dit is een opdracht die je individueel in je team uitvoert.
 
 ## Doel van deze opdracht
 
@@ -13,7 +13,7 @@ Bij FDND vinden we het belangrijk dat studenten [framework agnostisch](https://d
 
 ## Werkwijze
 
-In deze sprint experimenteer je met andere frameworks en tools; je ontwerpt en bouwt precies dezelfde website met een andere tech-stack. Er staat ook een [Stagemarkt](stagemarkt.md) op het programma waar bedrijven en studenten kunnen kennismaken. In de studio kunnen de bedrijven en studenten vooruitkijken op een mogelijke afstudeerstage. 
+In deze sprint experimenteer je met andere frameworks en tools; je ontwerpt en bouwt precies dezelfde website met een andere tech-stack. Er staat ook een Stagemarkt op het programma waar bedrijven en studenten kunnen kennismaken. In de studio kunnen de bedrijven en studenten vooruitkijken op een mogelijke afstudeerstage. 
 
 Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende opdrachten in aan bod komen:
 
@@ -39,6 +39,6 @@ Deze opdrachten zijn done als:
 
 ### Individueel
 - [ ] Je hebt ten minste drie nieuwe frameworks en tools onderzocht en uitgeprobeerd
-- [ ] Je hebt dit onderzoek gedocumenteerd in Gists
+- [ ] Je hebt dit onderzoek gedocumenteerd in issues
 - [ ] Je onderzoek is afgerond en resultaten zijn gepresenteerd in de squad
  
