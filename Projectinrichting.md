@@ -2,7 +2,7 @@
 
 ## Projecinrichting
 
-Over herhaling in de SCRUM methodiek
+Over herhaling in de SCRUM methodiek.
 
 ### Aanpak
 <!-- We schrijven in principe geen tutorials maar helpen ze op weg. -->
