@@ -5,6 +5,8 @@
 Deze week heb je meerdere opdrachten waar je aan werkt, zowel individueel als samen met je team. Vandaag gaan we de code reviewen van de leertaak, de opdracht die je met jouw team uitvoert. Je gaat de code reviewen van twee andere teams. 
 
 ## Aanpak
+
+<!--
 Je gaat in jouw huidige team twee andere teams reviewen. Noteer op het whiteboard welke teams/opdrachtgevers jullie gaan reviewen, zodat elk team feedback krijgt.  
 
 Je werkt binnen jouw huidige team:
@@ -38,3 +40,5 @@ Je werkt binnen jouw huidige team:
   - Bedenk als team drie punten waarop jullie graag feedback ontvangen.
   - Noteer deze criteria op het whiteboard.
   - Laat het team dat jullie reviewt deze criteria meenemen in hun beoordeling.e review.
+
+-->
