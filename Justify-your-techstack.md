@@ -1,5 +1,8 @@
-
 # Choices, Choices - The Tech-stack
+
+<!--
+Met Playwright of andere tool, om visuele regressie te testen over de verschillende frameworks. Krijn wilt dit wel uitzoeken en uitleggen. 
+-->
 
 ## Justify Your Techstack
 
