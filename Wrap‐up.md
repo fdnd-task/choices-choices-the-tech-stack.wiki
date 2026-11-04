@@ -11,8 +11,7 @@ Vorige sprint hebben we samen een [todo lijst](https://github.com/fdnd-task/lose
 
 1. Oplevering
 2. Argumentatieproces
-3. Mentor feedback
-4. Voorbereiding retrospect
+3. Voorbereiding retrospect
 
 ### Oplevering
 
@@ -88,45 +87,6 @@ In het dagelijks leven zorgt logica voor heldere redenering, betere besluitvormi
 3. Beoordeel de aanvaardbaarheid. Het argumentatieschema dat je bij 2 hebt uitgewerkt is handig om te beoordelen of jouw onderbouwing solide is. Om argumenten te beoordelen stel je drie vragen: i) Is de argumentatie inhoudelijk correct? > zijn er genoeg argumenten ‘voor’ het standpunt. ii) Is de argumentatie inhoudelijk voldoende uitgewerkt? > zijn er überhaupt argumenten ‘tegen’? en iii) Ondersteund de argumentatie het standpunt? > worden tegenargumenten weerlegd.
 4. Werk je argumentatieschema uit. Het argumentatieschema biedt houvast bij het uitwerken of schrijven van je argument. Je weet immers hoe standpunt en argumenten samenhangen. Let bij het uitwerken op de volgende dingen: Gebruik een logische volgorde. Plaats je standpunt aan het begin en herhaal deze aan het eind van de conclusie. De alinea-indeling volgt de argumentatie. Losstaande argumenten en de uitwerking zijn aparte alinea’s. Argumenten die inhoudelijk bij elkaar horen vormen samen één alinea. Gebruik signaal- en verwijswoorden voor argumentatie om samenhang in de tekst aan te brengen. (Zie [taalwinkel.nl](taalwinkel.nl))
 
-### Mentor feedback
-
-Veel mentoren hebben feedback gekregen van de eerstejaars. Jullie hebben zelf ook gereflecteerd op je rol als mentor. Vandaag gaan we dit samenvoegen. We gaan hiervoor een oefening uitvoeren, geïnspireerd op de *mesotesleer*, de leer van het juiste midden, van filosoof Aristoteles. 
-
-Arie schreef dat elke deugd, een handeling die ‘goed’ is, in het midden tussen twee ondeugden staat. De ondeugden beschrijven de uitersten van een tekort of teveel aan die deugd. De deugd moed staat bijvoorbeeld tussen lafheid en overmoed. 
-
-```
-Lafheid ----------- Moed ----------- Overmoed
-```
-
-Deugdelijk handelen, iets wat elk persoon in potentie kan doen, is gericht op het juiste midden. Dat juiste midden is situatieafhankelijk, dus het hangt van de context en de personen in kwestie af of je iets meer naar het tekort of het teveel beweegt binnen een bepaalde handeling. De *mesotesleer* kan vandaag de dag dienen als instrument om je eigen handelen te evalueren en wij gaan dat toepassen op het mentorschap bij FDND.
-
-**🛠️ Opdracht mentor feedback (30 minuten)**  
-
-1. Beschrijf bij elk van je taken als [mentor](https://github.com/fdnd-task/mentor/blob/main/docs/INSTRUCTIONS.md#werkwijze) de extremen van het "tekort" en "teveel" en maak hier een lijn van:
-
-```
-Tekort ---------------------------- Teveel
-```
-
-```
-- Je bent één keer per week aanwezig op het afgesproken moment
-- Je stapt actief op eerstejaars studenten af om ze te helpen
-- Je luistert, vat samen en vraagt door bij het helpen van studenten
-- Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
-- Je beantwoordt vragen over HTML, CSS en JS
-- Je doet code/design reviews op leertaken
-- Je geeft feedback in issues van eerstejaars
-- Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven
-```
-
-2. Plaats jouw functioneren als mentor per taak op de lijn aan de hand van jouw eigen reflectie. Doe dit door een streepje op de lijn te zetten.
-
-3. Lees nu de feedback die je hebt gekregen van de eerstejaars. Bepaal per taak op basis van de ontvangen feedback de positie op de lijn waar mentees je zouden plaatsen, zet hier een duidelijke stip. NB: ook geen feedback is feedback over jouw rol als mentor!
-
-4. Bepaal per taak het punt waar je na volgende periode zou willen staan.
-
-5. Formuleer verbeterpunten in je mentorschap om de gewenste positie te bereiken. Neem in je overweging de eerder voorgenomen verbeteringen mee.
-
 ### Voorbereiding retrospect
 
 Tijdens de retrospect gaan we met de volgende onderdelen aan de slag:
@@ -150,10 +110,12 @@ Zorg ervoor dat vrijdag je backlog op orde is voor de sprintplanning. Dat beteke
 #### 3. Portflow bewijslast:
 Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren, inclusief STARR's. 
 
-1. S15: Refinement
-2. S15: Code & Design Review W1
-3. S15: Mentorschap
-4. S15: Techstack beargumentatie 
+<!--
+1. S16: Refinement
+2. S16: Code & Design Review W1
+3. S16: Mentorschap
+4. S16: Techstack beargumentatie 
+-->
 
 #### Extra bronnen
 <!-- Extra links voor documentatie en tutorials -->
@@ -163,12 +125,4 @@ Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren
 <!-- Dit is optioneel voor de hardlopers die iets extra's willen. -->
 
 
-
 ### ✒️ Leervragen
-<!-- 
-@TODO:
-1. Hoe vond je het om feedback van eerstejaars te ontvangen?
-2. 
-3. 
-
- -->
