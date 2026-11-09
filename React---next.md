@@ -7,8 +7,9 @@ Over het onderbouwd kiezen van een tech-stack.
 
 ## Doel van deze opdracht
 
-Je leert hoe je systematisch onderzoek doet naar een passende tech-stack voor een opdracht én hoe je deze keuze kunt onderbouwen en presenteren. Vandaag gaan we, na het college van Chanel van Triple/Hypersolid aan de slag met de installatie van React/Next. We gebruiken daarvoor de [documentatie op de Next.js website](https://nextjs.org/docs). Elk framework heeft specifieke backend systemen waar het goed mee samenwerkt, probeer vandaag een eerder door jou gebruikte API, bijvoorbeeld de API uit je project, om jouw oefening mee uit te voeren.
+Je leert hoe je systematisch onderzoek doet naar een passende tech-stack voor een opdracht én hoe je deze keuze kunt onderbouwen en presenteren. Vandaag gaan we, na het college van ... van Triple/Hypersolid aan de slag met de installatie van React/Next. We gebruiken daarvoor de [documentatie op de Next.js website](https://nextjs.org/docs). Elk framework heeft specifieke backend systemen waar het goed mee samenwerkt, probeer vandaag een eerder door jou gebruikte API, bijvoorbeeld de API uit je project, om jouw oefening mee uit te voeren.
 
+<!--
 ## Aanpak
 
 Afgelopen sprints heb je websites gebouwd met tooling: Directus, Sveltekit en Netlify. Zo’n serie tools die met elkaar werken noemen we vaak een *tech-stack*. In deze leertaak onderzoek je wat de voor- en nadelen van verschillende tech-stacks zijn.
@@ -52,6 +53,7 @@ Tenslotte is een **heldere interface** (bijv. API) waar je tegen aan programmeer
 1. Onderzoek de tech-stack op developer experience. Het beste is een klein project met de tech-stack proberen te realiseren, bijvoorbeeld een oude leertaak.
 2. Documenteer je bevindingen in een Gist! Bijvoorbeeld door genoemde punten te beschrijven: functies, betrouwbaarheid, gemak en helderheid.
 
+
 #### 3. Content Management eXperience
 
 Het CMS gaat gebruikt worden door de opdrachtgevers of andere content beheerders. Of de beheerders jouw CMS kunnen gebruiken hangt af van het gebruiksgemak en de benodigde technische capaciteit.
@@ -73,3 +75,4 @@ Hier wat bronnen die je kunnen helpen bij het structureren van je onderzoek:
 - https://www.velvetech.com/blog/choosing-project-tech-stack-basic-principles/
 - https://tray.io/blog/align-revenue-ops-tech-stack
 - https://www.zachleat.com/web/site-generator-review/  
+-->
