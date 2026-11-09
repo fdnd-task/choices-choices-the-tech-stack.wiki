@@ -7,7 +7,7 @@ Over het onderbouwd kiezen van een tech-stack.
 
 ## Doel van deze opdracht
 
-Je leert hoe je systematisch onderzoek doet naar een passende tech-stack voor een opdracht én hoe je deze keuze kunt onderbouwen en presenteren. Vandaag gaan we, na het college van ... van Triple/Hypersolid aan de slag met de installatie van React/Next. We gebruiken daarvoor de [documentatie op de Next.js website](https://nextjs.org/docs). Elk framework heeft specifieke backend systemen waar het goed mee samenwerkt, probeer vandaag een eerder door jou gebruikte API, bijvoorbeeld de API uit je project, om jouw oefening mee uit te voeren.
+Je leert hoe je systematisch onderzoek doet naar een passende tech-stack voor een opdracht én hoe je deze keuze kunt onderbouwen en presenteren. Vandaag gaan we, na het college van ... van Hypersolid aan de slag met de installatie van React/Next. We gebruiken daarvoor de [documentatie op de Next.js website](https://nextjs.org/docs). Elk framework heeft specifieke backend systemen waar het goed mee samenwerkt, probeer vandaag een eerder door jou gebruikte API, bijvoorbeeld de API uit je project, om jouw oefening mee uit te voeren.
 
 <!--
 ## Aanpak
