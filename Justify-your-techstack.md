@@ -14,13 +14,13 @@ Je leert hoe je systematisch onderzoek doet naar een passende tech-stack voor ee
 
 ## Aanpak
 
-Afgelopen sprints heb je websites gebouwd met tooling: Directus, Sveltekit en Netlify. Zo’n serie tools die met elkaar werken noemen we vaak een *tech-stack*. In deze leertaak onderzoek je wat de voor- en nadelen van verschillende tech-stacks zijn. Naast een paar door ons gekozen tech-stacks - 11ty en React/Next - staat het je vrij om zelf nóg een keuze te maken, voor de hand liggende keuzes voor frameworks zijn: Vue, React, Astro, Angular of Nuxt maar iets totaal anders mag ook. Uitgesloten zijn de tech-stack waar je al mee gewerkt hebt en de tech-stack die wij zelf presenteren. Elk framework heeft specifieke backend systemen waar het goed mee samenwerkt, denk aan: Directus, Prismic, Supabase, Hygraph, Firebase etcetera. Daarnaast kan je ook specifieke tools voor specifieke doeleinden gebruiken, bijvoorbeeld: three.js of Babylon.js voor 3d animatie, d3.js voor datavisualisaties. Kortom, keuze te over. Een overzicht van alle mogelijke keuzes vind je op [https://jamstack.org/](https://jamstack.org/) onder de kopjes Headless CMS en Site Generator.
+Afgelopen sprints heb je websites gebouwd met tooling: Directus, Sveltekit en Netlify. Zo’n serie tools die met elkaar werken noemen we vaak een *tech-stack*. In deze leertaak onderzoek je wat de voor- en nadelen van verschillende tech-stacks zijn. Naast een paar door ons gekozen tech-stacks - 11ty en React/Next - staat het je vrij om zelf nóg een keuze te maken, voor de hand liggende keuzes voor frameworks zijn: Vue, React, Astro, Angular of Nuxt maar iets totaal anders mag ook. Uitgesloten zijn de tech-stack waar je al mee gewerkt hebt en de tech-stack die wij zelf presenteren. Elk framework heeft specifieke backend systemen waar het goed mee samenwerkt, denk aan: Directus, Prismic, Supabase, Hygraph, Firebase etcetera. Daarnaast kan je ook specifieke tools voor specifieke doeleinden gebruiken, bijvoorbeeld: three.js of Babylon.js voor 3d animatie, d3.js voor datavisualisaties. Kortom, keuze te over. Een overzicht van alle mogelijke keuzes vind je op [https://jamstack.org/](https://jamstack.org/) onder de kopjes Headless CMS en Site Generator. In deze sprint gaan we alleen aan de slag met de frontend en maak je gebruik van Directus als Headless CMS (als dat mogelijk is uiteraard).
 
 Bij het onderzoeken van een mogelijke tech-stack is het belangrijk de belanghebbenden - in het engels *stakeholders* - goed in acht te nemen. Bij het werken met de tech-stack komen immers meerdere partijen samen. Jouw organisatie die als ontwikkelaar van een systeem ingehuurd wordt, de gebruiker die uiteindelijk met het systeem moet gaan werken én (medewerkers van) de opdrachtgever die het systeem gaat beheren.
 
 Jouw keuze voor een tech-stack heeft enorme impact op alledrie deze partijen en een verkeerde keuze kan een onbruikbaar systeem opleveren, iets wat we natuurlijk ten allen tijden willen voorkomen. Daarom is het verstandig bij het onderzoeken van een mogelijke tech-stack verschillende invalshoeken te gebruiken.
 
-In jouw onderzoek ga je van de drie eerdergenoemde invalshoeken uit bij het onderzoeken van de gebruikservaring:
+In jouw onderzoek ga je van de twee eerdergenoemde invalshoeken uit bij het onderzoeken van de gebruikservaring:
 - [User eXperience (UX)](#1-user-experience)
 - [Developer eXperience (DX)](#2-developer-experience)
 <!--
@@ -45,7 +45,7 @@ Denk aan de door jou in het verleden bij FDND opgedane kennis omtrent UX bij het
 ##### Aanpak
 1. Beschrijf de verschillende type personen in de doelgroep en bepaal wat de randvoorwaarden zijn die door bijvoorbeeld hun devices of tech-geletterdheid gesteld worden.
 2. Onderzoek de tech-stack op user experience. Bijvoorbeeld door het doen van een snelle WCAG audit met lighthouse of Axe of een device test met een van de devices uit het device lab (de plastic koffers). Houdt je eerdere ervaring bij FDND met betrekking tot UX in het achterhoofd.
-3. Documenteer je bevindingen in een Gist!
+3. Documenteer je bevindingen in een issue!
 
 #### 2. Developer eXperience
 
@@ -62,7 +62,7 @@ Tenslotte is een **heldere interface** (bijv. API) waar je tegen aan programmeer
 ##### Aanpak
 
 1. Onderzoek de tech-stack op developer experience. Het beste is een klein project met de tech-stack proberen te realiseren, bijvoorbeeld een oude leertaak.
-2. Documenteer je bevindingen in een Gist! Bijvoorbeeld door genoemde punten te beschrijven: functies, betrouwbaarheid, gemak en helderheid.
+2. Documenteer je bevindingen in een issue! Bijvoorbeeld door genoemde punten te beschrijven: functies, betrouwbaarheid, gemak en helderheid.
 
 <!--
 #### 3. Content Management eXperience
@@ -74,7 +74,7 @@ Wat voor eisen stelt jouw tech-stack aan de beheerder van het systeem? Hebben ze
 ##### Aanpak
 
 1. Onderzoek de tech-stack op content management experience. Een andere opleiding bij de Faculteit, Smart Media Production, gaat over content-beheer. Misschien kan je een van hun studenten interviewen over wat ze prettig vinden. Je kunt zelfs vragen of ze in een door jouw opgezet systeem content toe te voegen en of ze dat prettig vinden..
-2. Documenteer je bevindingen in een Gist! 
+2. Documenteer je bevindingen in een issue! 
 -->
 #### 3. Presentatie (tijdens de retrospect)
 
