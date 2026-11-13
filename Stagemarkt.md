@@ -17,7 +17,7 @@ Dit zijn de bedrijven die zometeen aan de tafels zitten:
 | Hypersolid | Shyanta | Team 1 | Team 14 | Team 13 + 8 |
 | DEPT | Floris | Team 2 + 7 | Team 1 + 13 | Team 14 + 5 |
 | Werktijden.nl | David | Team 3 | Team 2 | Team 1 + 10 |
-| Funda | Lars | Team 4 + 10 | Team 3 + 5 | Team 2 + 12 |
+| Funda | Lars | Team 4 + 10 | Team 3 | Team 2 + 12 |
 | KNMI | Bas | Team 5 + 7 | Team 4 + 11 | Team 3 |
 | Magma Music Agency | Ruurt | Team 6 + 14 | Team 5 | Team 4 |
 | Digital Natives | Koos | Team 8 + 12 | Team 7 | Team 6 |
