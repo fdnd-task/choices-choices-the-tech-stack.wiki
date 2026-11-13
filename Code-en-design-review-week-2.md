@@ -1,8 +1,8 @@
 # Choices, Choices - The Tech-stack
 
-## Stagemarkt
+## Code en design review week 2
 
-Vandaag hebben we de stagemarkt
+
 ## Aanpak
 
 <!--
