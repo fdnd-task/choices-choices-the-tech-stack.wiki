@@ -2,8 +2,8 @@
 
 1. [Sprint Planning](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Sprintplanning)
 2. [Justify Your Techstack](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Justify-your-techstack)
-3. [Projectinrichting](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Projectinrichting)
 4. [Workshop 11ty](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/11ty)
+5. [Stagemarkt](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Stagemarkt)
 5. [Code/Design-review 2](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Code-en-design-review-week-2)
 6. [Workshop React/Next.js](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/React---next)
 7. [Wrap-up](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Wrap%E2%80%90up)
