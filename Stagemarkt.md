@@ -12,7 +12,7 @@ Jullie gaan in teams van 2 a 3 mensen langs bij deze bedrijven. Er zullen drie r
 
 Dit zijn de bedrijven die zometeen aan de tafels zitten:
 
-| Organisatie | Naam | Ronde 1 | Ronde 2 | Ronde 3 |
+| Organisatie | Naam | Ronde 1 - 15:30 | Ronde 2 - 15:50 | Ronde 3 - 16:10 |
 |---|---|---|---|---|
 | Hypersolid | Shyanta | Team | Team | Team |
 | DEPT | Floris | Team | Team | Team |
