@@ -25,7 +25,7 @@ Dit zijn de bedrijven die zometeen aan de tafels zitten:
 | Atlantis Digital | Tufan | Team 11 | Team 10 + 6 | Team 9 |
 | Clockwise | Emiel | Team 13 | Team 12 + 9 | Team 11 |
 | Coding the Curbs | Iskandar | - | - | Team 10 |
-| Bonana | Ferdi | - | - | Team 8 |
+| Bonano | Ferdi | - | - | Team 8 |
 | SRON | Martin | - | - | Team 5 |
 
 | Team | Studenten |
