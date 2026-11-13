@@ -4,7 +4,7 @@
 2. [Justify Your Techstack](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Justify-your-techstack)
 3. [Projectinrichting](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Projectinrichting)
 4. [Workshop 11ty](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/11ty)
-5. [Code/Design-review](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Code-Design-review-week-1)
+5. [Code/Design-review 2](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Code-en-design-review-week-2)
 6. [Workshop React/Next.js](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/React---next)
 7. [Wrap-up](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Wrap%E2%80%90up)
 8. [Presentaties Justify Your Techstack + retrospect](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Retrospect)
