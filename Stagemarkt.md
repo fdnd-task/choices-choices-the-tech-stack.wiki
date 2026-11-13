@@ -28,3 +28,6 @@ Dit zijn de bedrijven die zometeen aan de tafels zitten:
 | Coding the Curbs | Iskandar | Team | Team | Team |
 | Clockwise | Emiel | Team | Team | Team |
 | Bonana | Ferdi | Team | Team | Team |
+
+## Voorbereiding
+
