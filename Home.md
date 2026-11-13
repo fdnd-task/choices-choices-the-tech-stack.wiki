@@ -20,7 +20,7 @@ Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende op
 - [Sprint Planning](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Sprintplanning)
 - [Justify Your Techstack](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Justify-your-techstack)
 - [Projectinrichting](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Projectinrichting)
-
+- [Stagemarkt](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Stagemarkt)
 - [Workshop React/Next.js](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/React---next)
 - [Core SvelteKit Principles](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Core-SvelteKit-principes)
 - [Code/Design-review 2](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Code-Design-review-week-2)
