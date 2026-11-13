@@ -1,9 +1,8 @@
 # Choices, Choices - The Tech-stack
 
-## Code/Design-review
+## Stagemarkt
 
-Deze week heb je meerdere opdrachten waar je aan werkt, zowel individueel als samen met je team. Vandaag gaan we de code reviewen van de leertaak, de opdracht die je met jouw team uitvoert. Je gaat de code reviewen van twee andere teams. 
-
+Vandaag hebben we de stagemarkt
 ## Aanpak
 
 <!--
