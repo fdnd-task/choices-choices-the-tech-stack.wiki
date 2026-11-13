@@ -14,20 +14,16 @@ Dit zijn de bedrijven die zometeen aan de tafels zitten:
 
 | Organisatie | Naam | Ronde 1 - 15:30 | Ronde 2 - 15:50 | Ronde 3 - 16:10 |
 |---|---|---|---|---|
-| Hypersolid | Shyanta | Team 1 | Team 14 | Team 13 |
-| DEPT | Floris | Team 2 | Team 1 | Team 14 |
-| Werktijden.nl | David | Team 3 | Team 2 | Team 1 |
-| Funda | Lars | Team 4 | Team 3 | Team 2 |
-| KNMI | Bas | Team 5 | Team 4 | Team 3 |
-| Magma Music Agency | Ruurt | Team 6 | Team 5 | Team 4 |
-| SRON | Martin | Team 7 | Team 6 | Team 5 |
-| Digital Natives | Koos | Team 8 | Team 7 | Team 6 |
-| Academische Werkplaats Homeland | Roosmarijn | Team 9 | Team 8 | Team 7 |
-| Heldergroen | Kim | Team 10 | Team 9 | Team 8 |
-| Atlantis Digital | Tufan | Team 11 | Team 10 | Team 9 |
-| Coding the Curbs | Iskandar | Team 12 | Team 11 | Team 10 |
-| Clockwise | Emiel | Team 13 | Team 12 | Team 11 |
-| Bonana | Ferdi | Team 14 | Team 13 | Team 12 |
+| Hypersolid | Shyanta | Team 1 | Team 14 | Team 13 + 8 |
+| DEPT | Floris | Team 2 + 7 | Team 1 + 13 | Team 14 + 5 |
+| Werktijden.nl | David | Team 3 | Team 2 | Team 1 + 10 |
+| Funda | Lars | Team 4 + 10 | Team 3 + 5 | Team 2 + 12 |
+| KNMI | Bas | Team 5 + 7 | Team 4 + 11 | Team 3 |
+| Magma Music Agency | Ruurt | Team 6 + 14 | Team 5 | Team 4 |
+| Digital Natives | Koos | Team 8 + 12 | Team 7 | Team 6 |
+| Academische Werkplaats Homeland | Roosmarijn | Team 9 + 12 | Team 8 | Team 7 |
+| Atlantis Digital | Tufan | Team 11 | Team 10 + 6 | Team 9 |
+| Clockwise | Emiel | Team 13 | Team 12 + 9 | Team 11 |
 
 | Team | Studenten |
 |---|---|
@@ -45,4 +41,3 @@ Dit zijn de bedrijven die zometeen aan de tafels zitten:
 | Team 12 | Heba, Mete |
 | Team 13 | Sven, Bronx |
 | Team 14 | Luka, Isaac |
-
