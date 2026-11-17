@@ -4,58 +4,33 @@
 
 ### Aanpak
 
-In de vorige workshop heb je 11ty geïnstalleerd en een aanpak bedacht om frameworks te vergelijken. In deze vervolgworkshop onderzoek je hoe de 11ty- en SvelteKit-versies van jullie project presteren én welke renderstrategie past bij de verschillende pagina’s van je project.
-
-<!--
-
-## Voorbereiding
-
-Zorg dat je voordat je begint het volgende hebt:
-
-- een 11ty-versie en een SvelteKit-versie van vergelijkbare onderdelen van je project;
-- beide versies online op een publiek bereikbare URL, zodat Speedlify ze kan testen;
-- dezelfde of zo vergelijkbaar mogelijke content, afbeeldingen en functionaliteit;
-- een issue of document waarin je je testaanpak en bevindingen bijhoudt.
-
-_💡 ProTip: Lukt het niet om beide apps online te zetten? Bespreek met je docent een alternatief. Een vergelijking met verschillende testomstandigheden is niet heel nuttig._
+In de vorige workshop heb je 11ty geïnstalleerd en een aanpak bedacht om frameworks te vergelijken. In deze vervolgworkshop onderzoek je hoe de 11ty- en SvelteKit-versies van jullie project presteren. Daarnaast gaan we aan de slag met de renderstrategieen in SvelteKit, én welke renderstrategie past bij je project.
 
 
-## 1. Een nuttige vergelijking opzetten
+## 1. Testplan
 
 Een meetresultaat zegt pas iets als duidelijk is **wat** je hebt getest en **onder welke omstandigheden**. Een framework is niet automatisch sneller of beter op basis van één Lighthouse-score.
 
 ### 🛠️ Opdracht 1 — Maak je testplan (10 min)
 
-Bespreek met je team en leg vast in een issue:
+1. Welke pagina’s test je in beide frameworks? Denk aan wat je vorige week woensdag hebt opgezet als plan om te vergelijken.
+2. Wat zijn goede testen om uit te voeren? Schrijf deze op het bord.
+3. Hoe en waar ga je de testresultaten vastleggen? _Tip: een issue, maak deze alvast_
 
-1. Welke pagina’s testen jullie in beide apps? Kies bijvoorbeeld een overzichtspagina en een detailpagina.
-2. Zijn content, afbeeldingen, fonts en functionaliteit voldoende vergelijkbaar?
-3. Zijn beide apps getest op een vergelijkbare hostingomgeving?
-4. Hoe leggen jullie verschillen en mogelijke verklaringen vast?
-
-
-_💡 ProTip: Noteer vooraf wat gelijk moet zijn en wat onvermijdelijk verschilt. Zo voorkom je dat je achteraf alleen de uitkomst verklaart die je verwachtte._
-
----
-
-## 2. Meten met Speedlify
-
-Speedlify automatiseert Lighthouse-metingen voor websites en kan resultaten bewaren, zodat je ze over tijd kunt vergelijken. De precieze inrichting hangt af van de omgeving die jullie gebruiken; volg daarvoor de actuele documentatie.
+## 2. Meten
 
 ### 🛠️ Opdracht 2 — Test beide apps (35 min)
 
-1. Voeg de gekozen 11ty- en SvelteKit-URL’s toe aan jullie Speedlify-testopzet.
-2. Laat voor beide versies dezelfde pagina’s meten.
-3. Verzamel de resultaten voor onder andere:
+1. Ga het testplan uitvoeren
+3. Verzamel de resultaten voor bijv.:
    - Performance;
    - Accessibility;
    - Best Practices;
    - SEO;
    - relevante Lighthouse-metrics, zoals Largest Contentful Paint (LCP), Cumulative Layout Shift (CLS) en Total Blocking Time (TBT), als die in de rapportage beschikbaar zijn.
-4. Herhaal de meting of verzamel meerdere meetmomenten als dat binnen jullie opzet kan.
-5. Noteer naast de cijfers ook de omstandigheden: datum, URL, hosting en opvallende verschillen in de implementatie.
+4. Herhaal de meting nog eens om te bekijken of je dezelfde resultaten eruit krijgt
 
-### Leg de resultaten vast
+### Leg de resultaten vast zoals bijv:
 
 | Pagina | Framework | Performance | Accessibility | Best Practices | SEO | Opvallende metric of bevinding |
 |---|---|---:|---:|---:|---:|---|
@@ -64,19 +39,22 @@ Speedlify automatiseert Lighthouse-metingen voor websites en kan resultaten bewa
 | Detail | 11ty |  |  |  |  |  |
 | Detail | SvelteKit |  |  |  |  |  |
 
+
 ### 🛠️ Opdracht 3 — Interpreteer de uitkomst (25 min)
 
-Beantwoord met je team:
+Beschrijf in het issue dat je het opgezet voor het testplan:
 
-1. Welke verschillen vallen op? Zijn ze consistent over de gekozen pagina’s?
-2. Welke verschillen kunnen door het framework komen, en welke mogelijk door implementatie, assets, hosting of configuratie?
-3. Welke bevindingen uit Lighthouse geven concrete aanknopingspunten voor verbetering?
-4. Wat kun je op basis van deze test **niet** concluderen?
-5. Welke extra test zou helpen om een opvallende uitkomst te onderzoeken?
+1. Welke verschillen vallen op?
+2. Welke verschillen kunnen door het framework komen, en welke mogelijk door implementatie, assets of configuratie?
+4. Wat kun je op basis van deze testen **niet** concluderen?
+5. Zou er een extra test kunnen zijn die zou helpen om een opvallende uitkomst te onderzoeken?
+Extra: Welke bevindingen geven concrete aanknopingspunten voor verbetering van je project?
 
-_❗️ Let op: Lighthouse is een geautomatiseerde test onder specifieke omstandigheden. Een score is geen volledige meting van echte gebruikerservaring, toegankelijkheid of kwaliteit. Gebruik scores als aanwijzing; bekijk ook de onderliggende audits en test de website zelf handmatig._
+## 💪 Extra uitdaging
 
----
+Speedlify automatiseert Lighthouse-metingen voor websites en kan resultaten bewaren, zodat je ze over tijd kunt vergelijken. De precieze inrichting hangt af van de omgeving die jullie gebruiken; volg daarvoor de actuele documentatie.
+
+- [Speedlify](https://www.speedlify.dev/)
 
 ## 3. SSG, SSR en CSR in SvelteKit
 
