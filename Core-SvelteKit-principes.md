@@ -11,7 +11,7 @@ In de vorige workshop heb je 11ty geïnstalleerd en een aanpak bedacht om framew
 
 Een meetresultaat zegt pas iets als duidelijk is **wat** je hebt getest en **onder welke omstandigheden**. Een framework is niet automatisch sneller of beter op basis van één Lighthouse-score.
 
-### 🛠️ Opdracht 1 — Maak je testplan (10 min)
+### 🛠️ Opdracht 1 — Maak een testplan (10 min)
 
 1. Welke pagina’s test je in beide frameworks? Denk aan wat je vorige week woensdag hebt opgezet als plan om te vergelijken.
 2. Wat zijn goede testen om uit te voeren? Schrijf deze op het bord.
@@ -107,17 +107,11 @@ Kies één pagina waarover jullie twijfelen. Presenteer:
 - de afweging tussen actualiteit, gebruikerservaring, technische complexiteit en hosting;
 - wat jullie nog moeten uitzoeken of testen.
 
-## Extra uitdagingen
-
-- Test dezelfde pagina na een concrete performanceverbetering en vergelijk de resultaten.
-- Onderzoek of een detailroute met bekende content vooraf geprerenderd kan worden.
-- Vergelijk een pagina met JavaScript uit en aan: wat blijft bruikbaar en wat verandert?
-- Controleer handmatig een Lighthouse-audit in plaats van alleen de totaalscore te noteren.
-- Onderzoek welke testmethode aanvullend nuttig is voor jullie project, bijvoorbeeld een browsercheck met Playwright.
-
+<!--
 ## Checkout
 
 Doe een STARR-reflectie over je aanpak en bevindingen.
+-->
 
 ### ✒️ Leervragen
 
@@ -125,17 +119,11 @@ Zet je antwoorden in je learning journal:
 
 1. Wat heb je geleerd van de vergelijking tussen de 11ty- en SvelteKit-versies? Welke beperkingen had je test?
 2. Welke pagina’s van jullie project kunnen volgens jou worden geprerenderd, en waarom?
-3. Welke pagina’s hebben SSR of client-side gedrag nodig? Welke data of interactie maakt dat nodig?
-4. Wat is het verschil tussen een dynamische route en een pagina die per se dynamisch gerenderd moet worden?
-5. Welke technische keuze wil je als volgende testen of verbeteren?
+3. Wat is het verschil tussen een dynamische route en een pagina die per se dynamisch gerenderd moet worden?
 
 ## Extra bronnen
 
-- [Speedlify — GitHub](https://github.com/zachleat/speedlify)
 - [SvelteKit — Page options](https://svelte.dev/docs/kit/page-options)
 - [SvelteKit — Page data](https://svelte.dev/docs/kit/load)
 - [SvelteKit — Adapters](https://svelte.dev/docs/kit/adapters)
 - [Lighthouse — Overview](https://developer.chrome.com/docs/lighthouse/overview)
-- [Playwright — Getting started](https://playwright.dev/docs/intro)
-
--->
