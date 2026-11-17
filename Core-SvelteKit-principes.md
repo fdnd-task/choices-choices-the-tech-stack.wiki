@@ -24,7 +24,7 @@ Zorg dat je voordat je begint het volgende hebt:
 - dezelfde of zo vergelijkbaar mogelijke content, afbeeldingen en functionaliteit;
 - een issue of document waarin je je testaanpak en bevindingen bijhoudt.
 
-> Lukt het niet om beide apps online te zetten? Bespreek met je docent een alternatief. Een vergelijking met verschillende testomstandigheden is niet heel nuttig.
+_💡 ProTip: Lukt het niet om beide apps online te zetten? Bespreek met je docent een alternatief. Een vergelijking met verschillende testomstandigheden is niet heel nuttig._
 
 
 ## 1. Een nuttige vergelijking opzetten
@@ -40,7 +40,8 @@ Bespreek met je team en leg vast in een issue:
 3. Zijn beide apps getest op een vergelijkbare hostingomgeving?
 4. Hoe leggen jullie verschillen en mogelijke verklaringen vast?
 
-> **ProTip:** Noteer vooraf wat gelijk moet zijn en wat onvermijdelijk verschilt. Zo voorkom je dat je achteraf alleen de uitkomst verklaart die je verwachtte.
+
+_💡 ProTip: Noteer vooraf wat gelijk moet zijn en wat onvermijdelijk verschilt. Zo voorkom je dat je achteraf alleen de uitkomst verklaart die je verwachtte._
 
 ---
 
@@ -80,7 +81,7 @@ Beantwoord met je team:
 4. Wat kun je op basis van deze test **niet** concluderen?
 5. Welke extra test zou helpen om een opvallende uitkomst te onderzoeken?
 
-> **Let op:** Lighthouse is een geautomatiseerde test onder specifieke omstandigheden. Een score is geen volledige meting van echte gebruikerservaring, toegankelijkheid of kwaliteit. Gebruik scores als aanwijzing; bekijk ook de onderliggende audits en test de website zelf handmatig.
+_❗️ Let op: Lighthouse is een geautomatiseerde test onder specifieke omstandigheden. Een score is geen volledige meting van echte gebruikerservaring, toegankelijkheid of kwaliteit. Gebruik scores als aanwijzing; bekijk ook de onderliggende audits en test de website zelf handmatig._
 
 ---
 
@@ -134,19 +135,6 @@ Kies één pagina waarover jullie twijfelen. Presenteer:
 - minstens één alternatief;
 - de afweging tussen actualiteit, gebruikerservaring, technische complexiteit en hosting;
 - wat jullie nog moeten uitzoeken of testen.
-
----
-
-## Huiswerk
-
-Werk jullie pagina-inventaris bij en leg per route vast in een issue:
-
-- de gekozen strategie en de reden;
-- welke data de pagina nodig heeft en waar die vandaan komt;
-- welke SvelteKit-routeopties of data-loading-aanpak je verder wilt onderzoeken;
-- één verbeterpunt uit de Speedlify/Lighthouse-resultaten;
-- hoe je wilt controleren of die verbetering effect heeft.
-
 
 ## Extra uitdagingen
 
