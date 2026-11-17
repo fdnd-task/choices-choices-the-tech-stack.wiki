@@ -27,7 +27,7 @@ Een meetresultaat zegt pas iets als duidelijk is **wat** je hebt getest en **ond
    - Accessibility;
    - Best Practices;
    - SEO;
-   - relevante Lighthouse-metrics, zoals Largest Contentful Paint (LCP), Cumulative Layout Shift (CLS) en Total Blocking Time (TBT), als die in de rapportage beschikbaar zijn.
+   - relevante Lighthouse-metrics, zoals LCP, CLS en TBT, _als die in de rapportage beschikbaar zijn_.
 4. Herhaal de meting nog eens om te bekijken of je dezelfde resultaten eruit krijgt
 
 ### Leg de resultaten vast zoals bijv:
