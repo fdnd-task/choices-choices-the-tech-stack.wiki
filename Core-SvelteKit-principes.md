@@ -1,19 +1,12 @@
 # Choices, Choices - The Tech-stack
 
-# SvelteKit Core Principles
+## SvelteKit Core Principles
 
-## Performance meten en de juiste renderstrategie kiezen
-
-### Doel van deze workshop
+### Aanpak
 
 In de vorige workshop heb je 11ty geïnstalleerd en een aanpak bedacht om frameworks te vergelijken. In deze vervolgworkshop onderzoek je hoe de 11ty- en SvelteKit-versies van jullie project presteren én welke renderstrategie past bij de verschillende pagina’s van je project.
 
-Aan het einde kun je:
-
-- een eerlijke, reproduceerbare vergelijking opzetten tussen de 11ty- en SvelteKit-app;
-- Speedlify-resultaten lezen zonder één score als volledige waarheid te behandelen;
-- per pagina onderbouwen of SSG, SSR of CSR passend is;
-- je bevindingen vastleggen en vertalen naar concrete verbeteringen.
+<!--
 
 ## Voorbereiding
 
@@ -166,3 +159,5 @@ Zet je antwoorden in je learning journal:
 - [SvelteKit — Adapters](https://svelte.dev/docs/kit/adapters)
 - [Lighthouse — Overview](https://developer.chrome.com/docs/lighthouse/overview)
 - [Playwright — Getting started](https://playwright.dev/docs/intro)
+
+-->
