@@ -22,6 +22,8 @@ In sprint 14 hebben we samen een [todo lijst](https://github.com/fdnd-task/lose-
 
 Wat moet er in de oplevering zitten? We gaan de lijst uit sprint 14 even nalopen en bijwerken indien nodig.
 
+_extra benadrukken van het weggooien van loze branches_
+
 ### Readme
 - Inhoudsopgave
 - Live link
