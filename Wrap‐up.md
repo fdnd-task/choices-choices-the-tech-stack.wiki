@@ -14,7 +14,7 @@ In sprint 14 hebben we samen een [todo lijst](https://github.com/fdnd-task/lose-
 3. Quality assurance
 4. Voorbereiding retrospect
 
-### Oplevering
+## Oplevering
 
 **🛠️ Opdracht 1 (15 min)**  
 
@@ -70,13 +70,11 @@ Wat moet er in de oplevering zitten? We gaan de lijst uit sprint 14 even nalopen
    - Notulist
    - Presentatoren
 
-### Argumentatie proces
+## Argumentatie proces
 
 Jullie gaan vrijdag het onderzoek naar tech-stacks presenteren, kies daarbij welke tech-stack voor jou ideaal is in het licht van je teamproject. Het is de bedoeling dat je een solide argumentatie presenteert, daarbij kan je logica goed gebruiken.
 
 In het dagelijks leven zorgt logica voor heldere redenering, betere besluitvorming en solide onderbouwing. Voor frontend-ontwikkelaars vormt logica de basis van programmeerstructuren en gebruikersinteracties. In de filosofie helpt logica bij het structureren en evalueren van argumenten en conceptuele systemen.
-
-**🛠️ Opdracht (15 min)**
 
 1. Formuleer een standpunt en selecteer argumenten: Als je een standpunt hebt inventariseer je welke argumenten voor en welke argumenten tegen je kunt geven. Schrijf die op (en geef ze een simpele variabelenaam, A, B, C, D, E, F etc.)
 2. Maak een argumentatieschema, een breakdown voor een argument. Argumenten moeten duidelijk zijn en kloppen. Het standpunt moet aan de hand van argumenten stevig onderbouwd zijn. Zet de argumenten die je gaat gebruiken in een argumentatieschema. Dat geeft een goed overzicht van je onderbouwing. Tools die je kunt gebruiken: enkelvoudige-, meervoudige-, nevenschikkende- en onderschikkende argumentatie. <img width="880" height="255" alt="argumentatie" src="https://github.com/user-attachments/assets/75e0a826-6c60-4499-8f83-845a80b3e9f8" />
@@ -84,16 +82,17 @@ In het dagelijks leven zorgt logica voor heldere redenering, betere besluitvormi
 3. Beoordeel de aanvaardbaarheid. Het argumentatieschema dat je bij 2 hebt uitgewerkt is handig om te beoordelen of jouw onderbouwing solide is. Om argumenten te beoordelen stel je drie vragen: i) Is de argumentatie inhoudelijk correct? > zijn er genoeg argumenten ‘voor’ het standpunt. ii) Is de argumentatie inhoudelijk voldoende uitgewerkt? > zijn er überhaupt argumenten ‘tegen’? en iii) Ondersteund de argumentatie het standpunt? > worden tegenargumenten weerlegd.
 4. Werk je argumentatieschema uit. Het argumentatieschema biedt houvast bij het uitwerken of schrijven van je argument. Je weet immers hoe standpunt en argumenten samenhangen. Let bij het uitwerken op de volgende dingen: Gebruik een logische volgorde. Plaats je standpunt aan het begin en herhaal deze aan het eind van de conclusie. De alinea-indeling volgt de argumentatie. Losstaande argumenten en de uitwerking zijn aparte alinea’s. Argumenten die inhoudelijk bij elkaar horen vormen samen één alinea. Gebruik signaal- en verwijswoorden voor argumentatie om samenhang in de tekst aan te brengen. (Zie [taalwinkel.nl](taalwinkel.nl))
 
-### Voorbereiding retrospect
+## Quality assurance
+
+Joost, Krijn en Dorien gaan jullie reviewen als senior developers. Laat je project zien en ontvang waardevolle feedback. 
+
+## Voorbereiding retrospect
 
 Tijdens de retrospect gaan we met de volgende onderdelen aan de slag:
 
 1. Presentaties techstack
 2. Refinement & Retrospect
-2. Portflow bewijslast
-<!--
-4. Schets je ontwikkeling
--->
+3. Portflow bewijslast
 
 #### 1. Presentaties
 
@@ -104,9 +103,13 @@ Maak per team een presentatie, middels powerpoint/html/keynote, waarin je de vol
 3. Slide over framework teamlid 1
 4. Slide over framework teamlid 2
 5. Slide over framework teamlid 3
-6. Conclusie
+6. Conclusie, gebruik hier het argumentatie proces
 
-Je hebt per team 5 minuten voor de presentatie. Zorg ervoor dat de presentatie op een van jullie computers staat zodat we gemakkelijk kunnen switchen per team. 
+Je hebt per team **5** minuten voor de presentatie. Zorg ervoor dat de presentatie op een van jullie computers staat zodat we gemakkelijk kunnen switchen per team. 
+
+#### 2. Refinement & Retrospect
+
+Jullie gaan zelf een refinement doen en een retrospect op basis van Retromat, die jullie zelf in elkaar zetten.
 
 #### 3. Portflow bewijslast:
 
@@ -120,4 +123,9 @@ Zoals jullie hebben gemerkt hebben we deze sprint minder daily checkouts gegeven
 
 
 ### ✒️ Leervragen
-1. 
+
+Zet je antwoorden in je learning journal:
+
+1. Welke argumenten in je eigen betoog vind je het sterkst, en welke het zwakst?
+2. Wat heb je deze sprint geleerd over het kiezen van een tech-stack, dat je in een volgend project anders zou doen?
+3. Hoe vind je het om zelf meer bewijslast te verzamelen zonder dagelijkse check-outs?
