@@ -4,11 +4,11 @@
 
 ### Aanpak
 
-De afgelopen twee weken hebben jullie aan twee frameworks gewerkt, 11ty en React/Next. Vandaag gaan jullie aan de slag met een keuze voor een framework. 
+De afgelopen twee weken hebben jullie aan twee frameworks gewerkt, 11ty en React/Next. Vandaag gaan jullie aan de slag met de keuze voor een derde framework. 
 
 **Afstemming**
 
-Mocht je nog niet met je team hebben afgestemd welk framework iedereen oppakt, doe dit dan nu nog even.
+Mocht je nog niet met je team hebben afgestemd welk framework iedereen oppakt, doe dit dan nu nog even. Iedereen in het team pakt een ander framework op.
 
 Kijk naar de [jamstack](https://jamstack.org/generators/) om een framework uit te kiezen.
 
