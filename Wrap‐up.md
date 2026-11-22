@@ -19,61 +19,56 @@ Vorige sprint hebben we samen een [todo lijst](https://github.com/fdnd-task/lose
 
 #### Sprint oplever todo's:
 
-Wat moet er in de oplevering zitten?
-<!--
-- [`README.md`](#readme)
-- [Alles moet getest zijn](#testen)
-- [Projectboard](#projectboard)
-- [Opdrachtgever](#opdrachtgever)
-- Live staan + live link
+Wat moet er in de oplevering zitten? We gaan de lijst uit sprint 14 even nalopen en bijwerken indien nodig.
+
+### Readme
+- Inhoudsopgave
+- Live link
+- Installatie instructies
+- Beschrijving van de site
+- Mockups van de site
+- Gebruik van de site
+- Bronnen
+- Designkeuzes
+- Datamodel
+- Kenmerken van de site (code)
+- Link naar code conventies
+- Link naar CONTRIBUTING.MD
+
+### Website
+- Dod's van de leertaak
+- RAPPE principes gechecked
+- Geen onnodige code gecomment
+- Refactoring (bijv. DRY)
+- Figma design met een styleguide
 - Geen open pull requests
+- Ingewikkelde code hebben code comments
+- JSDocs voor documentatie (nog niet verplicht)
+- Branches deleten die gemerged zijn
+- Halfafgemaakte taken, in issue beschrijven wat er nog afgemaakt aan moet worden en terug op de backlog. Branch mag blijven bestaan. 
+- Zorgen dat het online staat(livelink)
 
-#### Opdrachtgever
-- Presentatie voorbereid (geen powerpoint!) voor de sprint review
-- Vragen voor de opdrachtgever voorbereiden
-- Agenda opgezet
-- Maakt een afspraak voor de sprint review
+### Projectboard
+- Nette label gebruik
+- Issues zijn geprioriteert in de backlog
+- Backlog, Epics, user stories, taken
+- Er zijn estimates
+- Issues zijn gesloten
+- Geen issues in progress en in review
+- Issues in de juiste kolommen
+- Issues zijn assigned
 
-#### Projectboard
-- Moscow is toegepast
-- User stories zijn gepokerd en hebben een waarde
-- User stories in juiste fase
-- Epics
-- User stories, als ... wil ik ... zodat ik ...
-- Issues/User stories sluiten
-- Backlog met user stories
-- Optioneel: deadlines op user stories
-- Refinement
-- DoD
-- DoR
+### Voorbereiden van de review
+- Live link
+- Voorbereiden wat we willen laten zien
+- Afspraak maken
+- Een agenda maken en opsturen naar opdrachtgever
+- Vragen voorbereiden
+- Volgorde van de presentatie
+- De rollen verdelen
+   - Notulist
+   - Presentatoren
 
-#### Refactor
-- Structuur van je mappen
-- Netjes uitlijnen van code
-- Ongebruikte code is verwijderd
-- Ongebruikte files zijn verwijderd
-- Comments in code
-- Comments met bronnen
-- Conventies uit `CONTRIBUTING.md` zijn gehandhaafd, inclusief FDND conventies
-- Code opdelen in components
-- Branches die gemerged zijn archiven (staat in FDND conventies hoe dat werkt)
-
-#### README
-- Informatie voor installatie, indien nodig een stukje code voor uitleg
-- Omschrijving van het project
-- Ontwerpkeuzes uitleggen, inclusief screenshots
-- Functionaliteiten uitleg
-- Uitleg hoe kun je bijdragen
-- Link naar de licentie
-- Datamodel vanuit mermaid
-
-#### Testen
-- Performance
-- A11y, tab, kleur, screenreader
-- User test
-- Responsive + Device test + Browser test
-- Html validator
--->
 ### Argumentatie proces
 
 Jullie gaan vrijdag het onderzoek naar tech-stacks presenteren, kies daarbij welke tech-stack voor jou ideaal is in het licht van je teamproject. Het is de bedoeling dat je een solide argumentatie presenteert, daarbij kan je logica goed gebruiken.
