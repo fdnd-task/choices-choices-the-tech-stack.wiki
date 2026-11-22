@@ -20,7 +20,7 @@ Vorige sprint hebben we samen een [todo lijst](https://github.com/fdnd-task/lose
 #### Sprint oplever todo's:
 
 Wat moet er in de oplevering zitten?
-
+<!--
 - [`README.md`](#readme)
 - [Alles moet getest zijn](#testen)
 - [Projectboard](#projectboard)
@@ -73,7 +73,7 @@ Wat moet er in de oplevering zitten?
 - User test
 - Responsive + Device test + Browser test
 - Html validator
-
+-->
 ### Argumentatie proces
 
 Jullie gaan vrijdag het onderzoek naar tech-stacks presenteren, kies daarbij welke tech-stack voor jou ideaal is in het licht van je teamproject. Het is de bedoeling dat je een solide argumentatie presenteert, daarbij kan je logica goed gebruiken.
