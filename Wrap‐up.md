@@ -16,9 +16,7 @@ In sprint 14 hebben we samen een [todo lijst](https://github.com/fdnd-task/lose-
 
 ## Oplevering
 
-**🛠️ Opdracht 1 (15 min)**  
-
-#### Sprint oplever todo's:
+### Sprint oplever todo's:
 
 Wat moet er in de oplevering zitten? We gaan de lijst uit sprint 15 even nalopen en bijwerken indien nodig.
 
@@ -88,7 +86,7 @@ Tijdens de retrospect gaan we met de volgende onderdelen aan de slag. Gebruik de
 2. Refinement & Retrospect
 3. Portflow bewijslast
 
-#### 1. Presentaties
+#### Presentaties
 
 Maak per team een presentatie, middels powerpoint/html/keynote, waarin je de volgende slides opneemt:
 
