@@ -20,8 +20,6 @@ In sprint 14 hebben we samen een [todo lijst](https://github.com/fdnd-task/lose-
 
 Wat moet er in de oplevering zitten? We gaan de lijst uit sprint 14 even nalopen en bijwerken indien nodig.
 
-_extra benadrukken van het weggooien van loze branches_
-
 ### Readme
 - Inhoudsopgave
 - Live link
@@ -47,7 +45,7 @@ _extra benadrukken van het weggooien van loze branches_
 - JSDocs voor documentatie (nog niet verplicht)
 - Branches deleten die gemerged zijn
 - Halfafgemaakte taken, in issue beschrijven wat er nog afgemaakt aan moet worden en terug op de backlog. Branch mag blijven bestaan. 
-- Zorgen dat het online staat(livelink)
+- Redeployment op dev (zodat alles klaar staat voor de review)
 
 ### Projectboard
 - Nette label gebruik
@@ -58,12 +56,14 @@ _extra benadrukken van het weggooien van loze branches_
 - Geen issues in progress en in review
 - Issues in de juiste kolommen
 - Issues zijn assigned
+- Milestone toevoegen aan issues
 
 ### Voorbereiden van de review
-- Live link
+- Live link, deployment van dev
 - Voorbereiden wat we willen laten zien
 - Afspraak maken
 - Een agenda maken en opsturen naar opdrachtgever
+    - met tijd indicaties per agenda punt
 - Vragen voorbereiden
 - Volgorde van de presentatie
 - De rollen verdelen
