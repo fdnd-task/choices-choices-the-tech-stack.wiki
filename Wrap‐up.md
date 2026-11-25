@@ -82,7 +82,6 @@ Joost, Krijn en Dorien gaan jullie reviewen als senior developers. Laat je proje
 - Buurtcampuskrant
 - Toolgankelijk
 - Nebula
-- Footguard
 
 **Krijn**
 - African air
@@ -93,6 +92,7 @@ Joost, Krijn en Dorien gaan jullie reviewen als senior developers. Laat je proje
 **Dorien**
 - Quickscan dashboard
 - Q42
+- Footguard
 - Prelude
 
 ## Voorbereiding retrospect
