@@ -78,6 +78,24 @@ Bekijk het argumentatie proces in de [retrospect wiki](https://github.com/fdnd-t
 
 Joost, Krijn en Dorien gaan jullie reviewen als senior developers. Laat je project zien en ontvang waardevolle feedback. 
 
+**Joost**
+- Buurtcampuskrant
+- Toolgankelijk
+- Nebula
+- Footguard
+
+**Krijn**
+- African air
+- Herstelkompas
+- Havana
+- Prolog
+
+**Dorien**
+- Nebula
+- Quickscan dashboard
+- Q42
+- Prelude
+
 ## Voorbereiding retrospect
 
 Tijdens de retrospect gaan we met de volgende onderdelen aan de slag. Gebruik de tijd tijdens de Quality assurance om je voor te bereiden op de retro en op je sprint review.
