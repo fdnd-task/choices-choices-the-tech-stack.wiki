@@ -87,12 +87,12 @@ Joost, Krijn en Dorien gaan jullie reviewen als senior developers. Laat je proje
 - African air
 - Herstelkompas
 - Havana
-- Prolog
+- Footguard
 
 **Dorien**
 - Quickscan dashboard
 - Q42
-- Footguard
+- Prolog
 - Prelude
 
 ## Voorbereiding retrospect
