@@ -91,7 +91,6 @@ Joost, Krijn en Dorien gaan jullie reviewen als senior developers. Laat je proje
 - Prolog
 
 **Dorien**
-- Nebula
 - Quickscan dashboard
 - Q42
 - Prelude
