@@ -20,7 +20,7 @@ In sprint 14 hebben we samen een [todo lijst](https://github.com/fdnd-task/lose-
 
 #### Sprint oplever todo's:
 
-Wat moet er in de oplevering zitten? We gaan de lijst uit sprint 14 even nalopen en bijwerken indien nodig.
+Wat moet er in de oplevering zitten? We gaan de lijst uit sprint 15 even nalopen en bijwerken indien nodig.
 
 _extra benadrukken van het weggooien van loze branches_
 
