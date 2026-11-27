@@ -38,7 +38,11 @@ Zet de presentatie klaar op 1
 
 ## Portflow bewijslast
 
-Je zult gemerkt hebben dat we deze sprint weinig daily checkouts hebben meegegeven. We gaan jullie dit blok goed voorbereiden op hoe je bewijslast kunt verzamelen tijdens je stage. Vandaag gaan we daar een aanzet toe geven. 
+Je zult gemerkt hebben dat we deze sprint weinig daily checkouts hebben meegegeven. We gaan jullie dit blok goed voorbereiden op hoe je bewijslast kunt verzamelen tijdens je stage. 
+
+We gaan teams maken waarin jullie gaan kijken welke bewijslast jullie kunnen verzamelen uit deze sprint.
+
+Schrijf op het bord, welke indicatoren je uit deze sprint kan halen en wat zou kunnen dienen als bewijslast. We gaan dit daarna klasikaal bespreken.
 
 ## Refinement & Retrospect
 
