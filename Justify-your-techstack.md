@@ -77,15 +77,18 @@ Wat voor eisen stelt jouw tech-stack aan de beheerder van het systeem? Hebben ze
 
 Het hele onderzoek is te substantieel om te presenteren. Voeg daarom de conclusie en een paar *key-insights* uit elk van bovenstaande stappen samen een presentatie. Maak een korte presentatie in bijvoorbeeld powerpoint, waarin je in maximaal 5 slides (zonder introsheet en agenda) jouw bevindingen presenteert. Zorg er voor dat jouw presentatie te begrijpen is voor iemand die weet wat het frontend vakgebied inhoudt. Je presenteert dus niet aan leken.
 
+<!--
+De presentatie vorm heb ik aangepast, zie de wrapup
 ##### Aanpak
 
 1. Maak een mooie introsheet
 2. Laat een slide over voor de agenda
 3. Vertaal de conclusie en belangrijkste inzichten met betrekking tot de gebruikservaring (UX) naar één slide, gebruik zo weinig mogelijk tekst maar probeer dingen visueel te maken.
 4. Vertaal de conclusie en belangrijkste inzichten met betrekking tot de ontwikkelervaring (DX) naar één slide, gebruik zo weinig mogelijk tekst maar probeer dingen visueel te maken.
-5. Vertaal de conclusie en belangrijkste inzichten met betrekking tot de content management ervaring (CMX) naar één slide, gebruik zo weinig mogelijk tekst maar probeer dingen visueel te maken.
-6. Vul de agenda aan met de titels van je dia’s…
-7. Presenteer in de squad!
+5. Vul de agenda aan met de titels van je dia’s…
+6. Presenteer in de squad!
+
+-->
 
 ### Bronnen
 Hier wat bronnen die je kunnen helpen bij het structureren van je onderzoek:
