@@ -54,6 +54,9 @@ Ga met je team een refinement uitvoeren, zorg dat je backlog klaarstaat voor de 
 
 Voorgaande sprint hebben jullie met [Retromat](https://retromat.org/) retrospectives gedaan a.d.h.v. een format dat we jullie meegaven. Vanaf deze retrospective gaan jullie zelf een format kiezen, ga naar Retromat en klik eens door de verschillende opties. Kies een format waarvan je denkt de meeste feedback mee op te kunnen halen en jullie samenwerking nog beter te maken.
 
+**🛠️ Opdracht living standards**  
+
+Jullie gaan zelf op zoek naar een interessant, recent, artikel en gaan die uitproberen en schrijven er een post over op het random channel. 
 
 <!-- Dit is hoe je een opdracht omschrijft:
 **🛠️ Opdracht 1 (of een titel) (10 min)**  
