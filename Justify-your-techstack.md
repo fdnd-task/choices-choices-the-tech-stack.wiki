@@ -96,3 +96,43 @@ Hier wat bronnen die je kunnen helpen bij het structureren van je onderzoek:
 - https://www.velvetech.com/blog/choosing-project-tech-stack-basic-principles/
 - https://tray.io/blog/align-revenue-ops-tech-stack
 - https://www.zachleat.com/web/site-generator-review/  
+
+<!--
+Dit was een post van Mete in random, deze kunnen we meenemen als tip voor volgend jaar.
+
+Tip: git worktree voor de framework-vergelijking
+Doe je de vergelijking in één repo met een branch per framework? Dan is git worktree misschien handig. Als je van branch wisselt, blijven er bestanden van het vorige framework liggen (zoals dist of node_modules) en moet je steeds opnieuw npm install doen.
+ 
+Met git worktree krijgt elke branch een eigen map, en die mappen horen bij dezelfde repo:
+ 
+- mijn-repo → branch framework-a
+- mijn-repo-framework-b → branch framework-b
+- mijn-repo-framework-c → branch framework-c
+ 
+Zo maak je er een (in je projectmap):
+ 
+git worktree add ../mapnaam branchnaam
+ 
+- ../mapnaam: de naam van de nieuwe map. ../ zet hem naast je projectmap, niet erin
+- branchnaam: de branch die in die map komt
+ 
+Bijvoorbeeld: git worktree add ../mijn-repo-framework-b framework-b
+ 
+Daarna doe je in de nieuwe map één keer npm install.
+ 
+Wat het je oplevert:
+
+- Geen bestanden meer van een ander framework in je map
+- Niet meer npm install na elk wisselen
+- Meerdere frameworks tegelijk draaien, handig om ze te vergelijken
+- Commits en pushes gaan gewoon naar dezelfde repo
+ 
+Let op: een branch kan maar in één map tegelijk open staan. Wil je aan een branch werken, ga dan naar de map van die branch in plaats van te wisselen.
+ 
+Meer lezen: https://git-scm.com/docs/git-worktree
+
+Git - git-worktree Documentation
+ 
+
+
+-->
